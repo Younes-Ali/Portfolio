@@ -45,6 +45,7 @@ header{
         align-items: center;
         gap: 1rem;
         text-align: center;
+        padding-bottom: 50px;
     }
     h2{
         width: 706px;
@@ -124,6 +125,10 @@ header{
         border-width: 1px;
         opacity: 0.5;
         z-index: -1;
+        @media screen and (max-width:1150px){
+            top: 0;
+            z-index: 2;
+        }
     }
     .ovel{
         position: absolute;
@@ -162,10 +167,12 @@ header{
         }
     }
     img{
-        rotate: 180deg;
         position: absolute;
         bottom: -55px;
-        right: -304px;
+        right: -80px;
+        @media screen and (max-width:1150px){
+            bottom: 0;
+        }
     }
 }
 
@@ -180,6 +187,11 @@ header{
             font-size: 88px;
             line-height: 88px;
             letter-spacing: -2.5px;
+            @media screen and (max-width:1150px){
+                font-size: 40px;
+                line-height: 40px;
+                letter-spacing: -1.14px;
+            }
         }
         a{
             color: white;
@@ -192,10 +204,16 @@ header{
         }
     }
     .body{
+        @media screen and (max-width:1024px){
+            justify-content: center !important;
+        }
         .pro{
             width: 540px;
+            max-width: 100%;
+            padding: 15px;
             img{
                 width: 100%;
+                object-fit: contain;
             }
             h3{
                 color: white;
@@ -218,20 +236,21 @@ header{
                 }
             }
         }
-        .space{
-            margin-bottom: 69px;
-        }
     }
 }
 
 footer{
     background: #242424;
     margin-top: 139px;
+    @media screen and (max-width:1150px){
+        text-align: center;
+    }
     .up{
         padding-top: 84px;
         position: relative;
         .l{
             width: 445px;
+            max-width: 100%;
             h2{
                 color: white;
                 margin-bottom: 32px;
@@ -240,6 +259,12 @@ footer{
                 font-size: 88px;
                 line-height: 88px;
                 letter-spacing: -2.5px;
+                @media screen and (max-width:1150px){
+                    font-size: 40px;
+                    line-height: 40px;
+                    letter-spacing: -1.14px;
+                    text-align: center;
+                }
             }
             p{
                 color: #D9D9D9;
@@ -248,10 +273,16 @@ footer{
                 font-size: 18px;
                 line-height: 28px;
                 letter-spacing: 0px;
+                @media screen and (max-width:1150px){
+                    font-size: 16px;
+                    line-height: 26px;
+                    text-align: center;
+                }
             }
         }
         form{
             width: 445px;
+            max-width: 100%;
             gap: 32px;
             input,textarea{
                 background: #242424;
@@ -272,6 +303,9 @@ footer{
                 letter-spacing: 2.29px;
                 text-decoration: underline #4EE1A0 2px;
                 text-underline-offset: 15px;
+                @media screen and (max-width:1150px){
+                    margin-left: 130px;
+                }
             }
             .ovels{
                     position: absolute;
